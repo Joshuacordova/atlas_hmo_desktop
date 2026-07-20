@@ -1,0 +1,617 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{D64C36D6-94B5-4D52-9629-B80A63DA1465}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>atlas.hmo.My.MyApplication</StartupObject>
+    <RootNamespace>atlas.hmo</RootNamespace>
+    <AssemblyName>atlas.hmo</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+    <PublishUrl>\\10.195.74.233\atlas\_Deployments\HMO\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>true</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <UpdateUrl>http://atlasph.concentrix.com/HMO/</UpdateUrl>
+    <TargetCulture>en</TargetCulture>
+    <ProductName>ATLAS HMO</ProductName>
+    <PublisherName>ATLAS HMO</PublisherName>
+    <SuiteName>atlas.hmo</SuiteName>
+    <MinimumRequiredVersion>1.6.0.16</MinimumRequiredVersion>
+    <ApplicationRevision>17</ApplicationRevision>
+    <ApplicationVersion>1.6.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>false</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>atlas.hmo.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>atlas.hmo.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>E4B731D6510557E72EAD07F6D3DCC68CFC538546</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>atlas.hmo_2_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>HMO Icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DocumentFormat.OpenXml, Version=2.16.0.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17, processorArchitecture=MSIL">
+      <HintPath>..\packages\DocumentFormat.OpenXml.2.16.0\lib\net40\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus, Version=7.5.1.0, Culture=neutral, PublicKeyToken=ea159fdaa78159a1, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.7.5.1\lib\net35\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.Interfaces, Version=7.5.0.0, Culture=neutral, PublicKeyToken=a694d7f3b0907a61, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.Interfaces.7.5.0\lib\net35\EPPlus.Interfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus.System.Drawing, Version=7.5.0.0, Culture=neutral, PublicKeyToken=2308d35469c9bac0, processorArchitecture=MSIL">
+      <HintPath>..\packages\EPPlus.System.Drawing.7.5.0\lib\net35\EPPlus.System.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelNumberFormat, Version=1.1.0.0, Culture=neutral, PublicKeyToken=23c6f5d73be07eca, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelNumberFormat.1.1.0\lib\net20\ExcelNumberFormat.dll</HintPath>
+    </Reference>
+    <Reference Include="FontAwesome.Sharp, Version=5.12.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\FontAwesome.Sharp.5.12.1\lib\net45\FontAwesome.Sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.3.2\lib\net40\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="MySql.Data, Version=8.0.30.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.0.30\lib\net452\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\netstandard1.1\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.DirectoryServices.AccountManagement" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.IdentityModel" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\netstandard1.1\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Net.Http.WebRequest" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Runtime" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.1.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.3.0\lib\netstandard1.0\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Ubiety.Dns.Core, Version=2.2.1.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.0.30\lib\net452\Ubiety.Dns.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="ZstdNet, Version=1.4.5.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.8.0.30\lib\net452\ZstdNet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Controllers\AmendmentController.vb" />
+    <Compile Include="Controllers\EmailTemplateController.vb" />
+    <Compile Include="Controllers\FullAndFinaPayController.vb" />
+    <Compile Include="Controllers\ActualDeductionController.vb" />
+    <Compile Include="Controllers\EnrollmentController.vb" />
+    <Compile Include="Controllers\LoginController.vb" />
+    <Compile Include="Controllers\MemberRecordController.vb" />
+    <Compile Include="Controllers\PayrollInputController.vb" />
+    <Compile Include="Controllers\ReportController.vb" />
+    <Compile Include="Controllers\UserController.vb" />
+    <Compile Include="Forms\Login\frmRegionalFormatGuide.Designer.vb">
+      <DependentUpon>frmRegionalFormatGuide.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Login\frmRegionalFormatGuide.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controllers\PlanUpgradeController.vb" />
+    <Compile Include="Forms\Maintenance\frmHtmlEditor.Designer.vb">
+      <DependentUpon>frmHtmlEditor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Maintenance\frmHtmlEditor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Maintenance\frmUserMaintenance.Designer.vb">
+      <DependentUpon>frmUserMaintenance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Maintenance\frmUserMaintenance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Maintenance\frmPayoutMaintenance_new.Designer.vb">
+      <DependentUpon>frmPayoutMaintenance_new.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Maintenance\frmPayoutMaintenance_new.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Maintenance\frmEmailTemplate.Designer.vb">
+      <DependentUpon>frmEmailTemplate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Maintenance\frmEmailTemplate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Main\frmStatus.Designer.vb">
+      <DependentUpon>frmStatus.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Main\frmStatus.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Modals\EnrollmentModal.Designer.vb">
+      <DependentUpon>EnrollmentModal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Modals\EnrollmentModal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Reports\frmCustomMessage.Designer.vb">
+      <DependentUpon>frmCustomMessage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Reports\frmCustomMessage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Reports\frmCustomReport.Designer.vb">
+      <DependentUpon>frmCustomReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Reports\frmCustomReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Reports\frmEmailReport.Designer.vb">
+      <DependentUpon>frmEmailReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Reports\frmEmailReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Reports\frmActualDeductionReport.Designer.vb">
+      <DependentUpon>frmActualDeductionReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Reports\frmActualDeductionReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Reports\frmFfpReport.Designer.vb">
+      <DependentUpon>frmFfpReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Reports\frmFfpReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmAmendments.Designer.vb">
+      <DependentUpon>frmAmendments.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmAmendments.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmDeductions.Designer.vb">
+      <DependentUpon>frmDeductions.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmDeductions.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmMemberDetails.Designer.vb">
+      <DependentUpon>frmMemberDetails.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmMemberDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Validations\frmActualDeductionListValidationList.Designer.vb">
+      <DependentUpon>frmActualDeductionListValidationList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Validations\frmActualDeductionListValidationList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Validations\frmAmendmentsValidationList.Designer.vb">
+      <DependentUpon>frmAmendmentsValidationList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Validations\frmAmendmentsValidationList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Validations\frmPayrollInputValidationList.Designer.vb">
+      <DependentUpon>frmPayrollInputValidationList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Validations\frmPayrollInputValidationList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Validations\frmFullAndFinalPayValidationList.Designer.vb">
+      <DependentUpon>frmFullAndFinalPayValidationList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Validations\frmFullAndFinalPayValidationList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Validations\frmPlanUpgardeValidationList.Designer.vb">
+      <DependentUpon>frmPlanUpgardeValidationList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Validations\frmPlanUpgardeValidationList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Validations\frmEnrollmentValidationList.Designer.vb">
+      <DependentUpon>frmEnrollmentValidationList.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Validations\frmEnrollmentValidationList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmPayrollInput.Designer.vb">
+      <DependentUpon>frmPayrollInput.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmPayrollInput.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmFullAndFinalPay.Designer.vb">
+      <DependentUpon>frmFullAndFinalPay.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmFullAndFinalPay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmPlanUpgrade.Designer.vb">
+      <DependentUpon>frmPlanUpgrade.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmPlanUpgrade.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmMemberRecord.Designer.vb">
+      <DependentUpon>frmMemberRecord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmMemberRecord.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="htmlEditor.Designer.vb">
+      <DependentUpon>htmlEditor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="htmlEditor.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Models\ActualDeductionModel.vb" />
+    <Compile Include="Models\EmailModel.vb" />
+    <Compile Include="Models\MemberTypeModel.vb" />
+    <Compile Include="Extensions\LocalExtentions.vb" />
+    <Compile Include="Forms\Main\frmHeader.Designer.vb">
+      <DependentUpon>frmHeader.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Main\frmHeader.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Main\frmMain.Designer.vb">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Main\frmMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Login\frmLogin.Designer.vb">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Login\frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Login\frmLoginInfo.Designer.vb">
+      <DependentUpon>frmLoginInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Login\frmLoginInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmEnrollment.Designer.vb">
+      <DependentUpon>frmEnrollment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Uploaders\frmEnrollment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Models\EnrollmentModel.vb" />
+    <Compile Include="Models\LoginInfoModel.vb" />
+    <Compile Include="Models\PayoutMaintenanceModel.vb" />
+    <Compile Include="Models\PayrollInputModel.vb" />
+    <Compile Include="Models\TemplateControllModel.vb" />
+    <Compile Include="Models\UserModel.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Services\DataService.vb" />
+    <Compile Include="Services\EnrollmentService.vb" />
+    <Compile Include="Services\EnrollmentValidation.vb" />
+    <Compile Include="Services\LoggerService.vb" />
+    <Compile Include="Services\LoginService.vb" />
+    <Compile Include="Services\MessageDictionary.vb" />
+    <Compile Include="Services\PayrollInputService.vb" />
+    <Compile Include="Services\ReportService.vb" />
+    <Compile Include="Services\TemplateService.vb" />
+    <Compile Include="Services\UtilityService.vb" />
+    <Compile Include="Unittest\DataServiceTest.Designer.vb">
+      <DependentUpon>DataServiceTest.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Unittest\DataServiceTest.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Unittest\frmATOMReport.Designer.vb">
+      <DependentUpon>frmATOMReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Unittest\frmATOMReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Unittest\frmComputationTest.Designer.vb">
+      <DependentUpon>frmComputationTest.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Unittest\frmComputationTest.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Unittest\ILogger.vb" />
+    <Compile Include="Unittest\LoggerServices.vb" />
+    <Compile Include="Unittest\SomeClass1.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\Login\frmRegionalFormatGuide.resx">
+      <DependentUpon>frmRegionalFormatGuide.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Maintenance\frmHtmlEditor.resx">
+      <DependentUpon>frmHtmlEditor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Maintenance\frmUserMaintenance.resx">
+      <DependentUpon>frmUserMaintenance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Maintenance\frmPayoutMaintenance_new.resx">
+      <DependentUpon>frmPayoutMaintenance_new.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Maintenance\frmEmailTemplate.resx">
+      <DependentUpon>frmEmailTemplate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Main\frmHeader.resx">
+      <DependentUpon>frmHeader.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Main\frmMain.resx">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Login\frmLogin.resx">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Login\frmLoginInfo.resx">
+      <DependentUpon>frmLoginInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Main\frmStatus.resx">
+      <DependentUpon>frmStatus.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Modals\EnrollmentModal.resx">
+      <DependentUpon>EnrollmentModal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Reports\frmCustomMessage.resx">
+      <DependentUpon>frmCustomMessage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Reports\frmCustomReport.resx">
+      <DependentUpon>frmCustomReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Reports\frmEmailReport.resx">
+      <DependentUpon>frmEmailReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Reports\frmActualDeductionReport.resx">
+      <DependentUpon>frmActualDeductionReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Reports\frmFfpReport.resx">
+      <DependentUpon>frmFfpReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmAmendments.resx">
+      <DependentUpon>frmAmendments.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmDeductions.resx">
+      <DependentUpon>frmDeductions.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmEnrollment.resx">
+      <DependentUpon>frmEnrollment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmMemberDetails.resx">
+      <DependentUpon>frmMemberDetails.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Validations\frmActualDeductionListValidationList.resx">
+      <DependentUpon>frmActualDeductionListValidationList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Validations\frmAmendmentsValidationList.resx">
+      <DependentUpon>frmAmendmentsValidationList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Validations\frmPayrollInputValidationList.resx">
+      <DependentUpon>frmPayrollInputValidationList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Validations\frmFullAndFinalPayValidationList.resx">
+      <DependentUpon>frmFullAndFinalPayValidationList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Validations\frmPlanUpgardeValidationList.resx">
+      <DependentUpon>frmPlanUpgardeValidationList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Validations\frmEnrollmentValidationList.resx">
+      <DependentUpon>frmEnrollmentValidationList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmPayrollInput.resx">
+      <DependentUpon>frmPayrollInput.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmFullAndFinalPay.resx">
+      <DependentUpon>frmFullAndFinalPay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmPlanUpgrade.resx">
+      <DependentUpon>frmPlanUpgrade.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Uploaders\frmMemberRecord.resx">
+      <DependentUpon>frmMemberRecord.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="htmlEditor.resx">
+      <DependentUpon>htmlEditor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Unittest\DataServiceTest.resx">
+      <DependentUpon>DataServiceTest.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Unittest\frmATOMReport.resx">
+      <DependentUpon>frmATOMReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Unittest\frmComputationTest.resx">
+      <DependentUpon>frmComputationTest.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.Debug.config">
+      <DependentUpon>App.config</DependentUpon>
+      <IsTransformFile>true</IsTransformFile>
+    </None>
+    <None Include="App.Release.config">
+      <DependentUpon>App.config</DependentUpon>
+      <IsTransformFile>true</IsTransformFile>
+    </None>
+    <None Include="atlas.hmo_1_TemporaryKey.pfx" />
+    <None Include="atlas.hmo_2_TemporaryKey.pfx" />
+    <None Include="atlas.hmo_TemporaryKey.pfx" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config">
+      <TransformOnBuild>true</TransformOnBuild>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="HMO Icon.ico" />
+    <Content Include="Resources\Atlas Preload Background Compressed Final.gif" />
+    <Content Include="Resources\Atlas Preload Background Compressed Final1.gif" />
+    <Content Include="Resources\Atlas Preload Compressed Final.gif" />
+    <Content Include="Resources\Atlas STAR ATOM - Regional Format Guide.jpg" />
+    <Content Include="Resources\atlasicon.ico" />
+    <None Include="Resources\CNX_Full Color_RGB.png" />
+    <Content Include="Resources\Compressed ATLAS.gif" />
+    <Content Include="Resources\Compressed CNX.gif" />
+    <Content Include="Resources\images.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
